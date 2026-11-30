@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-26T08:30:53+00:00",
+  "checked_at": "2026-11-30T08:36:34+00:00",
   "origin": "arXiv official cs.AI/cs.LG RSS",
   "disclaimer": "自动关键词筛选，仅是论文线索；未精读、未核验方法和实验，不代表研究结论。",
   "papers": [
@@ -120,6 +120,19 @@
       "evidence_level": "unreviewed_metadata"
     },
     {
+      "id": "2611.37090",
+      "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
+      "url": "https://arxiv.org/abs/2611.37090",
+      "abstract_excerpt": "arXiv:2611.37090v1 Announce Type: cross Abstract: Video diffusion models (VDMs) generate visually convincing footage but routinely violate physical laws. Pairing them with reasoning agents that rewrite the prompt seems a natural fix, but existing physics-aware",
+      "relevance_terms": [
+        "harness",
+        "self-improvement",
+        "agent"
+      ],
+      "score": 20,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
       "id": "2606.01770",
       "title": "Adaptive Auto-Harness: Sustained Self-Improvement for Agentic System Deployment on Open-Ended Task Streams",
       "url": "https://arxiv.org/abs/2606.01770",
@@ -145,6 +158,32 @@
       "evidence_level": "unreviewed_metadata"
     },
     {
+      "id": "2609.26891",
+      "title": "Harness as a Language: A Minimalist Agent Framework With Maximal Expressivity",
+      "url": "https://arxiv.org/abs/2609.26891",
+      "abstract_excerpt": "arXiv:2609.26891v3 Announce Type: replace Abstract: Modern language-model agents are built around the agent loop: the LLM is placed in an environment exposing a set of tools, and the LLM has full control over the workflow by alternating between tool calls and ",
+      "relevance_terms": [
+        "harness",
+        "self-improvement",
+        "agent"
+      ],
+      "score": 19,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
+      "id": "2609.34633",
+      "title": "GenMem: Generative Symbolic Memory for Self-Evolving Harness",
+      "url": "https://arxiv.org/abs/2609.34633",
+      "abstract_excerpt": "arXiv:2609.34633v2 Announce Type: replace Abstract: Long-term memory supports the self-evolution of LLM agents by retaining experience and skills across tasks and enabling their retrieval, reuse, and revision in subsequent long-horizon decision-making. Yet exi",
+      "relevance_terms": [
+        "harness",
+        "self-evolution",
+        "agent"
+      ],
+      "score": 19,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
       "id": "2609.38372",
       "title": "Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer",
       "url": "https://arxiv.org/abs/2609.38372",
@@ -162,45 +201,6 @@
       "title": "The Trinity: Capability-Driven Recursive Self-Improvement for Multimodal Agents",
       "url": "https://arxiv.org/abs/2610.36077",
       "abstract_excerpt": "arXiv:2610.36077v2 Announce Type: replace Abstract: Multimodal intelligence can be viewed as human-guided co-evolution between worlds and agents through interaction. However, scaling this process faces two bottlenecks: constructing heterogeneous, verifiable en",
-      "relevance_terms": [
-        "harness",
-        "self-improvement",
-        "agent"
-      ],
-      "score": 19,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2610.40747",
-      "title": "Mage-VL-Cowork: A Full Training Recipe to Learn Hybrid Computer Use From Evolved Harnesses",
-      "url": "https://arxiv.org/abs/2610.40747",
-      "abstract_excerpt": "arXiv:2610.40747v1 Announce Type: cross Abstract: Effective computer-use agents (CUAs) should seamlessly combine visual GUI interaction with code and terminal execution within a single policy. We present Mage-VL-Cowork, a 4B hybrid CUA trained from a general m",
-      "relevance_terms": [
-        "harness",
-        "computer use",
-        "agent"
-      ],
-      "score": 19,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2611.02102",
-      "title": "NorthCUA Technical Report: Turbocharging Computer-Use Agents through Experience at Scale",
-      "url": "https://arxiv.org/abs/2611.02102",
-      "abstract_excerpt": "arXiv:2611.02102v2 Announce Type: replace Abstract: Scaling computer-use agents from individual actions to complex software work requires experience that connects decisions to complete outcomes. We present NorthCUA, an integrated system for turbocharging compu",
-      "relevance_terms": [
-        "harness",
-        "self-improvement",
-        "agent"
-      ],
-      "score": 19,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2611.02839",
-      "title": "CARE: Grounded Recursive Self-Improvement for Production Customer-Service Agents",
-      "url": "https://arxiv.org/abs/2611.02839",
-      "abstract_excerpt": "arXiv:2611.02839v1 Announce Type: new Abstract: Recursive self-improvement (RSI) in production agents involves transforming accumulated experience into reliable model updates while adapting to evolving business policies. We present CARE (Customer-service Agent",
       "relevance_terms": [
         "harness",
         "self-improvement",
