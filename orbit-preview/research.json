@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T08:36:34+00:00",
+  "checked_at": "2026-12-02T02:52:50+00:00",
   "origin": "arXiv official cs.AI/cs.LG RSS",
   "disclaimer": "自动关键词筛选，仅是论文线索；未精读、未核验方法和实验，不代表研究结论。",
   "papers": [
@@ -69,13 +69,13 @@
       "evidence_level": "unreviewed_metadata"
     },
     {
-      "id": "2611.25380",
-      "title": "Beyond Weight Updates: Evolving Agent Harnesses for Domain Specialization",
-      "url": "https://arxiv.org/abs/2611.25380",
-      "abstract_excerpt": "arXiv:2611.25380v1 Announce Type: new Abstract: Domain specialization of LLM agents is usually framed as a weight-update problem: collect trajectories, run reinforcement learning (RL) or supervised fine-tuning (SFT), and deploy a new checkpoint. We study a com",
+      "id": "2611.41420",
+      "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
+      "url": "https://arxiv.org/abs/2611.41420",
+      "abstract_excerpt": "arXiv:2611.41420v1 Announce Type: cross Abstract: Integrating context compaction techniques into agentic reinforcement learning (RL) allows large-language-model (LLM)-based agents to overcome the limit of the context window and to explore and learn more thorou",
       "relevance_terms": [
-        "harness",
-        "scaffold",
+        "agentic reinforcement learning",
+        "agentic rl",
         "reinforcement learning"
       ],
       "score": 23,
@@ -95,6 +95,19 @@
       "evidence_level": "unreviewed_metadata"
     },
     {
+      "id": "2608.27086",
+      "title": "A Contract-Centered Architecture for Scalable and Manageable Agentic Runtimes",
+      "url": "https://arxiv.org/abs/2608.27086",
+      "abstract_excerpt": "arXiv:2608.27086v3 Announce Type: replace Abstract: Enterprise agentic systems change along two axes: the capabilities admitted for a task and the capacity available to run them. We assign business behavior to Skills, logical admission and verification to the ",
+      "relevance_terms": [
+        "harness",
+        "scaffold",
+        "agent"
+      ],
+      "score": 20,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
       "id": "2610.29458",
       "title": "Harness Scaling for Generalizable Agentic Reinforcement Learning",
       "url": "https://arxiv.org/abs/2610.29458",
@@ -102,6 +115,19 @@
       "relevance_terms": [
         "harness",
         "reinforcement learning"
+      ],
+      "score": 20,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
+      "id": "2610.32813",
+      "title": "HarnessMinusMinus: A Technical Report on Efficient Agent Harnesses",
+      "url": "https://arxiv.org/abs/2610.32813",
+      "abstract_excerpt": "arXiv:2610.32813v3 Announce Type: replace Abstract: Agent harnesses often invoke reasoning after each tool result, even when earlier calls have already determined subsequent actions. We introduce HarnessMinusMinus (HarnessMM), a framework centered on Executabl",
+      "relevance_terms": [
+        "harness",
+        "self-improvement",
+        "agent"
       ],
       "score": 20,
       "evidence_level": "unreviewed_metadata"
@@ -178,32 +204,6 @@
       "relevance_terms": [
         "harness",
         "self-evolution",
-        "agent"
-      ],
-      "score": 19,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2609.38372",
-      "title": "Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer",
-      "url": "https://arxiv.org/abs/2609.38372",
-      "abstract_excerpt": "arXiv:2609.38372v3 Announce Type: replace-cross Abstract: A harness is the code around a language model agent that organizes prompts, calls tools, manages context, and controls execution. As models grow stronger, recent work has begun to let agents improve the",
-      "relevance_terms": [
-        "harness",
-        "self-improvement",
-        "agent"
-      ],
-      "score": 19,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2610.36077",
-      "title": "The Trinity: Capability-Driven Recursive Self-Improvement for Multimodal Agents",
-      "url": "https://arxiv.org/abs/2610.36077",
-      "abstract_excerpt": "arXiv:2610.36077v2 Announce Type: replace Abstract: Multimodal intelligence can be viewed as human-guided co-evolution between worlds and agents through interaction. However, scaling this process faces two bottlenecks: constructing heterogeneous, verifiable en",
-      "relevance_terms": [
-        "harness",
-        "self-improvement",
         "agent"
       ],
       "score": 19,
