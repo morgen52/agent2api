@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T02:52:50+00:00",
+  "checked_at": "2026-12-03T07:40:46+00:00",
   "origin": "arXiv official cs.AI/cs.LG RSS",
   "disclaimer": "自动关键词筛选，仅是论文线索；未精读、未核验方法和实验，不代表研究结论。",
   "papers": [
@@ -25,6 +25,19 @@
         "harness",
         "self-improvement",
         "tool use"
+      ],
+      "score": 24,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
+      "id": "2612.03069",
+      "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2612.03069",
+      "abstract_excerpt": "arXiv:2612.03069v1 Announce Type: new Abstract: Recent advances in self-correction (SC) and recursive self-improvement (RSI) offer new ways to improve large language models' reasoning. A natural approach is to accumulate correction experience as reusable skill",
+      "relevance_terms": [
+        "self-improvement",
+        "self-evolution",
+        "test-time learning"
       ],
       "score": 24,
       "evidence_level": "unreviewed_metadata"
@@ -191,19 +204,6 @@
       "relevance_terms": [
         "harness",
         "self-improvement",
-        "agent"
-      ],
-      "score": 19,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2609.34633",
-      "title": "GenMem: Generative Symbolic Memory for Self-Evolving Harness",
-      "url": "https://arxiv.org/abs/2609.34633",
-      "abstract_excerpt": "arXiv:2609.34633v2 Announce Type: replace Abstract: Long-term memory supports the self-evolution of LLM agents by retaining experience and skills across tasks and enabling their retrieval, reuse, and revision in subsequent long-horizon decision-making. Yet exi",
-      "relevance_terms": [
-        "harness",
-        "self-evolution",
         "agent"
       ],
       "score": 19,
