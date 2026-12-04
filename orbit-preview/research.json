@@ -1,8 +1,21 @@
 {
-  "checked_at": "2026-12-03T07:40:46+00:00",
+  "checked_at": "2026-12-04T07:59:46+00:00",
   "origin": "arXiv official cs.AI/cs.LG RSS",
   "disclaimer": "自动关键词筛选，仅是论文线索；未精读、未核验方法和实验，不代表研究结论。",
   "papers": [
+    {
+      "id": "2612.05163",
+      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "url": "https://arxiv.org/abs/2612.05163",
+      "abstract_excerpt": "arXiv:2612.05163v1 Announce Type: cross Abstract: Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke t",
+      "relevance_terms": [
+        "harness",
+        "agentic reinforcement learning",
+        "reinforcement learning"
+      ],
+      "score": 25,
+      "evidence_level": "unreviewed_metadata"
+    },
     {
       "id": "2606.12318",
       "title": "Chain of Operators: An Inference-Time Harness for In-Context Operator Learning",
@@ -172,35 +185,23 @@
       "evidence_level": "unreviewed_metadata"
     },
     {
+      "id": "2612.05129",
+      "title": "Mem-$\\infty$: Test-time Evolving Memory Embedding Models",
+      "url": "https://arxiv.org/abs/2612.05129",
+      "abstract_excerpt": "arXiv:2612.05129v1 Announce Type: new Abstract: Long-term memory supports foundation-model agents across sessions and tasks. Existing memory harnesses entrust memory formation, revision, retention, and recall to elaborate, hand-designed external scaffolds. We ",
+      "relevance_terms": [
+        "harness",
+        "scaffold",
+        "agent"
+      ],
+      "score": 20,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
       "id": "2606.01770",
       "title": "Adaptive Auto-Harness: Sustained Self-Improvement for Agentic System Deployment on Open-Ended Task Streams",
       "url": "https://arxiv.org/abs/2606.01770",
       "abstract_excerpt": "arXiv:2606.01770v3 Announce Type: replace Abstract: Auto-harness systems improve LLM agents by adapting prompts, skills, tools, and supporting infrastructure from execution feedback. Sustaining these gains on open-ended task streams requires handling growing h",
-      "relevance_terms": [
-        "harness",
-        "self-improvement",
-        "agent"
-      ],
-      "score": 19,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2608.25593",
-      "title": "JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution",
-      "url": "https://arxiv.org/abs/2608.25593",
-      "abstract_excerpt": "按任务即时生成由记忆、规划、动作与能力模块组成的 Harness；训练包含定制、修复、演化三个阶段。",
-      "relevance_terms": [
-        "harness",
-        "self-evolution"
-      ],
-      "score": 19,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2609.26891",
-      "title": "Harness as a Language: A Minimalist Agent Framework With Maximal Expressivity",
-      "url": "https://arxiv.org/abs/2609.26891",
-      "abstract_excerpt": "arXiv:2609.26891v3 Announce Type: replace Abstract: Modern language-model agents are built around the agent loop: the LLM is placed in an environment exposing a set of tools, and the LLM has full control over the workflow by alternating between tool calls and ",
       "relevance_terms": [
         "harness",
         "self-improvement",
