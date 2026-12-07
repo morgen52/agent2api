@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T07:59:46+00:00",
+  "checked_at": "2026-12-07T08:27:15+00:00",
   "origin": "arXiv official cs.AI/cs.LG RSS",
   "disclaimer": "自动关键词筛选，仅是论文线索；未精读、未核验方法和实验，不代表研究结论。",
   "papers": [
@@ -198,16 +198,16 @@
       "evidence_level": "unreviewed_metadata"
     },
     {
-      "id": "2606.01770",
-      "title": "Adaptive Auto-Harness: Sustained Self-Improvement for Agentic System Deployment on Open-Ended Task Streams",
-      "url": "https://arxiv.org/abs/2606.01770",
-      "abstract_excerpt": "arXiv:2606.01770v3 Announce Type: replace Abstract: Auto-harness systems improve LLM agents by adapting prompts, skills, tools, and supporting infrastructure from execution feedback. Sustaining these gains on open-ended task streams requires handling growing h",
+      "id": "2612.06385",
+      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "url": "https://arxiv.org/abs/2612.06385",
+      "abstract_excerpt": "arXiv:2612.06385v1 Announce Type: cross Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a pro",
       "relevance_terms": [
         "harness",
-        "self-improvement",
+        "scaffold",
         "agent"
       ],
-      "score": 19,
+      "score": 20,
       "evidence_level": "unreviewed_metadata"
     }
   ]
