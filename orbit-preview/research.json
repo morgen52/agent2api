@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T08:27:15+00:00",
+  "checked_at": "2026-12-08T18:41:00+00:00",
   "origin": "arXiv official cs.AI/cs.LG RSS",
   "disclaimer": "自动关键词筛选，仅是论文线索；未精读、未核验方法和实验，不代表研究结论。",
   "papers": [
@@ -44,9 +44,9 @@
     },
     {
       "id": "2612.03069",
-      "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
+      "title": "Learning Reusable Skills from Self-Correction for Mathematical Reasoning",
       "url": "https://arxiv.org/abs/2612.03069",
-      "abstract_excerpt": "arXiv:2612.03069v1 Announce Type: new Abstract: Recent advances in self-correction (SC) and recursive self-improvement (RSI) offer new ways to improve large language models' reasoning. A natural approach is to accumulate correction experience as reusable skill",
+      "abstract_excerpt": "arXiv:2612.03069v2 Announce Type: replace Abstract: Recent advances in self-correction (SC) and self-improvement (SI) offer new ways to improve large language models' reasoning. A natural approach is to accumulate correction experience as reusable skills to gu",
       "relevance_terms": [
         "self-improvement",
         "self-evolution",
@@ -134,6 +134,19 @@
       "evidence_level": "unreviewed_metadata"
     },
     {
+      "id": "2609.09134",
+      "title": "Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails",
+      "url": "https://arxiv.org/abs/2609.09134",
+      "abstract_excerpt": "arXiv:2609.09134v2 Announce Type: replace Abstract: Agent harnesses (the system prompt, tool set, execution hooks, and context-management scaffolding around a model) are a critical determinant of agentic task success, and automated harness evolution has recent",
+      "relevance_terms": [
+        "harness",
+        "scaffold",
+        "agent"
+      ],
+      "score": 20,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
       "id": "2610.29458",
       "title": "Harness Scaling for Generalizable Agentic Reinforcement Learning",
       "url": "https://arxiv.org/abs/2610.29458",
@@ -189,19 +202,6 @@
       "title": "Mem-$\\infty$: Test-time Evolving Memory Embedding Models",
       "url": "https://arxiv.org/abs/2612.05129",
       "abstract_excerpt": "arXiv:2612.05129v1 Announce Type: new Abstract: Long-term memory supports foundation-model agents across sessions and tasks. Existing memory harnesses entrust memory formation, revision, retention, and recall to elaborate, hand-designed external scaffolds. We ",
-      "relevance_terms": [
-        "harness",
-        "scaffold",
-        "agent"
-      ],
-      "score": 20,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2612.06385",
-      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
-      "url": "https://arxiv.org/abs/2612.06385",
-      "abstract_excerpt": "arXiv:2612.06385v1 Announce Type: cross Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a pro",
       "relevance_terms": [
         "harness",
         "scaffold",
