@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T18:41:00+00:00",
+  "checked_at": "2026-12-09T11:36:30+00:00",
   "origin": "arXiv official cs.AI/cs.LG RSS",
   "disclaimer": "自动关键词筛选，仅是论文线索；未精读、未核验方法和实验，不代表研究结论。",
   "papers": [
@@ -46,7 +46,7 @@
       "id": "2612.03069",
       "title": "Learning Reusable Skills from Self-Correction for Mathematical Reasoning",
       "url": "https://arxiv.org/abs/2612.03069",
-      "abstract_excerpt": "arXiv:2612.03069v2 Announce Type: replace Abstract: Recent advances in self-correction (SC) and self-improvement (SI) offer new ways to improve large language models' reasoning. A natural approach is to accumulate correction experience as reusable skills to gu",
+      "abstract_excerpt": "arXiv:2612.03069v3 Announce Type: replace Abstract: Recent advances in self-correction (SC) and self-improvement (SI) offer new ways to improve large language models' reasoning. A natural approach is to accumulate correction experience as reusable skills to gu",
       "relevance_terms": [
         "self-improvement",
         "self-evolution",
