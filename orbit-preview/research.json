@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T11:36:30+00:00",
+  "checked_at": "2026-12-10T22:58:34+00:00",
   "origin": "arXiv official cs.AI/cs.LG RSS",
   "disclaimer": "自动关键词筛选，仅是论文线索；未精读、未核验方法和实验，不代表研究结论。",
   "papers": [
@@ -56,6 +56,19 @@
       "evidence_level": "unreviewed_metadata"
     },
     {
+      "id": "2607.26656",
+      "title": "VulAgentRL: Detecting Interprocedural Vulnerabilities via Agentic Reinforcement Learning over Code Property Graphs",
+      "url": "https://arxiv.org/abs/2607.26656",
+      "abstract_excerpt": "arXiv:2607.26656v2 Announce Type: replace-cross Abstract: Real-world vulnerabilities often span multiple functions, yet most learning-based detectors classify each function in isolation: on a sample of real CVEs, we find that 71.7% of vulnerable functions requ",
+      "relevance_terms": [
+        "agentic reinforcement learning",
+        "agentic rl",
+        "reinforcement learning"
+      ],
+      "score": 23,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
       "id": "2608.10090",
       "title": "CHORUS: Coverage-Guided Agentic RL and Policy Consolidation for Testbench Stimulus Generation",
       "url": "https://arxiv.org/abs/2608.10090",
@@ -105,6 +118,19 @@
         "reinforcement learning"
       ],
       "score": 23,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
+      "id": "2607.21419",
+      "title": "PATS: Policy-Aware Training Scaffolding for Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2607.21419",
+      "abstract_excerpt": "arXiv:2607.21419v3 Announce Type: replace Abstract: In long-horizon LLM agent reinforcement learning, weak policies often repeat similar failures, producing uninformative rollout trajectories and limiting effective policy optimization. Existing skill-centric m",
+      "relevance_terms": [
+        "agentic reinforcement learning",
+        "scaffold",
+        "reinforcement learning"
+      ],
+      "score": 22,
       "evidence_level": "unreviewed_metadata"
     },
     {
@@ -179,32 +205,6 @@
       "relevance_terms": [
         "harness",
         "self-improvement",
-        "agent"
-      ],
-      "score": 20,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2611.37090",
-      "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
-      "url": "https://arxiv.org/abs/2611.37090",
-      "abstract_excerpt": "arXiv:2611.37090v1 Announce Type: cross Abstract: Video diffusion models (VDMs) generate visually convincing footage but routinely violate physical laws. Pairing them with reasoning agents that rewrite the prompt seems a natural fix, but existing physics-aware",
-      "relevance_terms": [
-        "harness",
-        "self-improvement",
-        "agent"
-      ],
-      "score": 20,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2612.05129",
-      "title": "Mem-$\\infty$: Test-time Evolving Memory Embedding Models",
-      "url": "https://arxiv.org/abs/2612.05129",
-      "abstract_excerpt": "arXiv:2612.05129v1 Announce Type: new Abstract: Long-term memory supports foundation-model agents across sessions and tasks. Existing memory harnesses entrust memory formation, revision, retention, and recall to elaborate, hand-designed external scaffolds. We ",
-      "relevance_terms": [
-        "harness",
-        "scaffold",
         "agent"
       ],
       "score": 20,
