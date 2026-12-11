@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T22:58:34+00:00",
+  "checked_at": "2026-12-11T15:18:47+00:00",
   "origin": "arXiv official cs.AI/cs.LG RSS",
   "disclaimer": "自动关键词筛选，仅是论文线索；未精读、未核验方法和实验，不代表研究结论。",
   "papers": [
@@ -51,6 +51,19 @@
         "self-improvement",
         "self-evolution",
         "test-time learning"
+      ],
+      "score": 24,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
+      "id": "2612.16328",
+      "title": "HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing",
+      "url": "https://arxiv.org/abs/2612.16328",
+      "abstract_excerpt": "arXiv:2612.16328v1 Announce Type: new Abstract: Continual self-improvement requires agents to use accumulated experience on subsequent tasks, yet failures may arise from limited executor capability or from inadequate planning, tool use, and execution control i",
+      "relevance_terms": [
+        "harness",
+        "self-improvement",
+        "tool use"
       ],
       "score": 24,
       "evidence_level": "unreviewed_metadata"
@@ -189,19 +202,6 @@
       "title": "HarnessMinusMinus: A Technical Report on Efficient Agent Harnesses",
       "url": "https://arxiv.org/abs/2610.32813",
       "abstract_excerpt": "arXiv:2610.32813v3 Announce Type: replace Abstract: Agent harnesses often invoke reasoning after each tool result, even when earlier calls have already determined subsequent actions. We introduce HarnessMinusMinus (HarnessMM), a framework centered on Executabl",
-      "relevance_terms": [
-        "harness",
-        "self-improvement",
-        "agent"
-      ],
-      "score": 20,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2611.34675",
-      "title": "RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
-      "url": "https://arxiv.org/abs/2611.34675",
-      "abstract_excerpt": "arXiv:2611.34675v1 Announce Type: cross Abstract: Robots should adapt to unfamiliar environments and acquire new skills through interaction, then execute those skills efficiently with practice. Vision-language-action policies provide efficient control, but oft",
       "relevance_terms": [
         "harness",
         "self-improvement",
