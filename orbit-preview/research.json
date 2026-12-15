@@ -1,8 +1,21 @@
 {
-  "checked_at": "2026-12-11T15:18:47+00:00",
+  "checked_at": "2026-12-15T14:04:02+00:00",
   "origin": "arXiv official cs.AI/cs.LG RSS",
   "disclaimer": "自动关键词筛选，仅是论文线索；未精读、未核验方法和实验，不代表研究结论。",
   "papers": [
+    {
+      "id": "2612.21970",
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "url": "https://arxiv.org/abs/2612.21970",
+      "abstract_excerpt": "arXiv:2612.21970v1 Announce Type: new Abstract: Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither prov",
+      "relevance_terms": [
+        "agentic reinforcement learning",
+        "agentic rl",
+        "scaffold"
+      ],
+      "score": 31,
+      "evidence_level": "unreviewed_metadata"
+    },
     {
       "id": "2612.05163",
       "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
@@ -134,10 +147,49 @@
       "evidence_level": "unreviewed_metadata"
     },
     {
+      "id": "2612.21412",
+      "title": "ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts",
+      "url": "https://arxiv.org/abs/2612.21412",
+      "abstract_excerpt": "arXiv:2612.21412v1 Announce Type: new Abstract: Execution of stateful tools across multiple rollouts for the same task is a major serving cost in agentic reinforcement learning (RL). Existing caching methods either restrict reuse to stateless calls or require ",
+      "relevance_terms": [
+        "agentic reinforcement learning",
+        "agentic rl",
+        "reinforcement learning"
+      ],
+      "score": 23,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
+      "id": "2612.22039",
+      "title": "When to Remember: Working-Set Scheduling for Agentic RL Rollouts",
+      "url": "https://arxiv.org/abs/2612.22039",
+      "abstract_excerpt": "arXiv:2612.22039v1 Announce Type: new Abstract: Agentic reinforcement learning (RL) requires efficient rollout generation across multi-turn model and tool interactions. Synchronous rollouts advance a fixed batch of trajectories whose mean context length genera",
+      "relevance_terms": [
+        "agentic reinforcement learning",
+        "agentic rl",
+        "reinforcement learning"
+      ],
+      "score": 23,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
       "id": "2607.21419",
       "title": "PATS: Policy-Aware Training Scaffolding for Agentic Reinforcement Learning",
       "url": "https://arxiv.org/abs/2607.21419",
       "abstract_excerpt": "arXiv:2607.21419v3 Announce Type: replace Abstract: In long-horizon LLM agent reinforcement learning, weak policies often repeat similar failures, producing uninformative rollout trajectories and limiting effective policy optimization. Existing skill-centric m",
+      "relevance_terms": [
+        "agentic reinforcement learning",
+        "scaffold",
+        "reinforcement learning"
+      ],
+      "score": 22,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
+      "id": "2608.04788",
+      "title": "Agentic Reinforcement Learning with Observation-Calibrated Self-Distillation",
+      "url": "https://arxiv.org/abs/2608.04788",
+      "abstract_excerpt": "arXiv:2608.04788v2 Announce Type: replace Abstract: Large language model agents are commonly trained via reinforcement learning with sparse trajectory-level rewards, providing limited guidance on token-level update strength. On-Policy Self-Distillation (OPSD) ",
       "relevance_terms": [
         "agentic reinforcement learning",
         "scaffold",
@@ -157,57 +209,6 @@
         "agent"
       ],
       "score": 21,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2608.27086",
-      "title": "A Contract-Centered Architecture for Scalable and Manageable Agentic Runtimes",
-      "url": "https://arxiv.org/abs/2608.27086",
-      "abstract_excerpt": "arXiv:2608.27086v3 Announce Type: replace Abstract: Enterprise agentic systems change along two axes: the capabilities admitted for a task and the capacity available to run them. We assign business behavior to Skills, logical admission and verification to the ",
-      "relevance_terms": [
-        "harness",
-        "scaffold",
-        "agent"
-      ],
-      "score": 20,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2609.09134",
-      "title": "Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails",
-      "url": "https://arxiv.org/abs/2609.09134",
-      "abstract_excerpt": "arXiv:2609.09134v2 Announce Type: replace Abstract: Agent harnesses (the system prompt, tool set, execution hooks, and context-management scaffolding around a model) are a critical determinant of agentic task success, and automated harness evolution has recent",
-      "relevance_terms": [
-        "harness",
-        "scaffold",
-        "agent"
-      ],
-      "score": 20,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2610.29458",
-      "title": "Harness Scaling for Generalizable Agentic Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2610.29458",
-      "abstract_excerpt": "将 Harness 配置空间因子化，通过有覆盖性的训练配置和同任务跨 Harness 训练提升泛化。",
-      "relevance_terms": [
-        "harness",
-        "reinforcement learning"
-      ],
-      "score": 20,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2610.32813",
-      "title": "HarnessMinusMinus: A Technical Report on Efficient Agent Harnesses",
-      "url": "https://arxiv.org/abs/2610.32813",
-      "abstract_excerpt": "arXiv:2610.32813v3 Announce Type: replace Abstract: Agent harnesses often invoke reasoning after each tool result, even when earlier calls have already determined subsequent actions. We introduce HarnessMinusMinus (HarnessMM), a framework centered on Executabl",
-      "relevance_terms": [
-        "harness",
-        "self-improvement",
-        "agent"
-      ],
-      "score": 20,
       "evidence_level": "unreviewed_metadata"
     }
   ]
