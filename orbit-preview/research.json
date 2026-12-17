@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T14:04:02+00:00",
+  "checked_at": "2026-12-17T06:01:24+00:00",
   "origin": "arXiv official cs.AI/cs.LG RSS",
   "disclaimer": "自动关键词筛选，仅是论文线索；未精读、未核验方法和实验，不代表研究结论。",
   "papers": [
@@ -199,16 +199,16 @@
       "evidence_level": "unreviewed_metadata"
     },
     {
-      "id": "2610.40721",
-      "title": "MetaVul: Agentic Harness Discovery for Vulnerability Detection",
-      "url": "https://arxiv.org/abs/2610.40721",
-      "abstract_excerpt": "arXiv:2610.40721v1 Announce Type: cross Abstract: LLM agents are increasingly used to automate vulnerability detection, but reliable detection is challenging because agents must distinguish subtle, security-relevant fixes from benign code variation. While unde",
+      "id": "2612.27067",
+      "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.27067",
+      "abstract_excerpt": "arXiv:2612.27067v1 Announce Type: cross Abstract: Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the ",
       "relevance_terms": [
         "harness",
-        "scaffold",
-        "agent"
+        "web agent",
+        "reinforcement learning"
       ],
-      "score": 21,
+      "score": 22,
       "evidence_level": "unreviewed_metadata"
     }
   ]
