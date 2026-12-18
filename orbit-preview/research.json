@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T06:01:24+00:00",
+  "checked_at": "2026-12-18T07:13:16+00:00",
   "origin": "arXiv official cs.AI/cs.LG RSS",
   "disclaimer": "自动关键词筛选，仅是论文线索；未精读、未核验方法和实验，不代表研究结论。",
   "papers": [
@@ -108,6 +108,19 @@
       "evidence_level": "unreviewed_metadata"
     },
     {
+      "id": "2609.01736",
+      "title": "Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives",
+      "url": "https://arxiv.org/abs/2609.01736",
+      "abstract_excerpt": "arXiv:2609.01736v2 Announce Type: replace-cross Abstract: Large language models (LLMs) augmented with external tools have demonstrated remarkable capability in solving complex real-world tasks. However, existing approaches suffer from two key challenges: britt",
+      "relevance_terms": [
+        "harness",
+        "tool use",
+        "tool calling"
+      ],
+      "score": 23,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
       "id": "2610.08430",
       "title": "NeMo-DCR: Bit-Exact Delta-Compressed Refit for Scalable Agentic RL at Trillion-Parameter Scale",
       "url": "https://arxiv.org/abs/2610.08430",
@@ -193,19 +206,6 @@
       "relevance_terms": [
         "agentic reinforcement learning",
         "scaffold",
-        "reinforcement learning"
-      ],
-      "score": 22,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2612.27067",
-      "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.27067",
-      "abstract_excerpt": "arXiv:2612.27067v1 Announce Type: cross Abstract: Web agents automate complex online workflows by directly operating a web browser. The strongest agents today are built on proprietary models behind closed APIs, and the few open alternatives do not release the ",
-      "relevance_terms": [
-        "harness",
-        "web agent",
         "reinforcement learning"
       ],
       "score": 22,
