@@ -1,8 +1,21 @@
 {
-  "checked_at": "2026-12-18T07:13:16+00:00",
+  "checked_at": "2026-12-21T05:50:11+00:00",
   "origin": "arXiv official cs.AI/cs.LG RSS",
   "disclaimer": "自动关键词筛选，仅是论文线索；未精读、未核验方法和实验，不代表研究结论。",
   "papers": [
+    {
+      "id": "2612.30546",
+      "title": "InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.30546",
+      "abstract_excerpt": "arXiv:2612.30546v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards trains coding and terminal agents from expensive rollouts, yet a task on which every rollout fails yields no group-relative solver signal and is discarded. Such fail",
+      "relevance_terms": [
+        "harness",
+        "agentic reinforcement learning",
+        "scaffold"
+      ],
+      "score": 37,
+      "evidence_level": "unreviewed_metadata"
+    },
     {
       "id": "2612.21970",
       "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
@@ -111,7 +124,7 @@
       "id": "2609.01736",
       "title": "Harness Engineering in LLM Tool Use via Agent-Native Reusable Tool Primitives",
       "url": "https://arxiv.org/abs/2609.01736",
-      "abstract_excerpt": "arXiv:2609.01736v2 Announce Type: replace-cross Abstract: Large language models (LLMs) augmented with external tools have demonstrated remarkable capability in solving complex real-world tasks. However, existing approaches suffer from two key challenges: britt",
+      "abstract_excerpt": "arXiv:2609.01736v3 Announce Type: replace-cross Abstract: Large language models (LLMs) augmented with external tools have demonstrated remarkable capability in solving complex real-world tasks. However, existing approaches suffer from two key challenges: britt",
       "relevance_terms": [
         "harness",
         "tool use",
@@ -190,19 +203,6 @@
       "title": "PATS: Policy-Aware Training Scaffolding for Agentic Reinforcement Learning",
       "url": "https://arxiv.org/abs/2607.21419",
       "abstract_excerpt": "arXiv:2607.21419v3 Announce Type: replace Abstract: In long-horizon LLM agent reinforcement learning, weak policies often repeat similar failures, producing uninformative rollout trajectories and limiting effective policy optimization. Existing skill-centric m",
-      "relevance_terms": [
-        "agentic reinforcement learning",
-        "scaffold",
-        "reinforcement learning"
-      ],
-      "score": 22,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2608.04788",
-      "title": "Agentic Reinforcement Learning with Observation-Calibrated Self-Distillation",
-      "url": "https://arxiv.org/abs/2608.04788",
-      "abstract_excerpt": "arXiv:2608.04788v2 Announce Type: replace Abstract: Large language model agents are commonly trained via reinforcement learning with sparse trajectory-level rewards, providing limited guidance on token-level update strength. On-Policy Self-Distillation (OPSD) ",
       "relevance_terms": [
         "agentic reinforcement learning",
         "scaffold",
