@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T05:50:11+00:00",
+  "checked_at": "2026-12-22T14:15:24+00:00",
   "origin": "arXiv official cs.AI/cs.LG RSS",
   "disclaimer": "自动关键词筛选，仅是论文线索；未精读、未核验方法和实验，不代表研究结论。",
   "papers": [
@@ -7,7 +7,7 @@
       "id": "2612.30546",
       "title": "InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning",
       "url": "https://arxiv.org/abs/2612.30546",
-      "abstract_excerpt": "arXiv:2612.30546v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards trains coding and terminal agents from expensive rollouts, yet a task on which every rollout fails yields no group-relative solver signal and is discarded. Such fail",
+      "abstract_excerpt": "arXiv:2612.30546v2 Announce Type: replace Abstract: Reinforcement learning with verifiable rewards trains coding and terminal agents from expensive rollouts, yet a task on which every rollout fails yields no group-relative solver signal and is discarded. Such ",
       "relevance_terms": [
         "harness",
         "agentic reinforcement learning",
@@ -27,6 +27,19 @@
         "scaffold"
       ],
       "score": 31,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
+      "id": "2606.03762",
+      "title": "Which Trajectories Should an Agent Learn From? Tool-Aware Online Data Curation for Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2606.03762",
+      "abstract_excerpt": "arXiv:2606.03762v2 Announce Type: replace Abstract: Agentic reinforcement learning (RL) equips large language models (LLMs) with tool-use capabilities that substantially improve reasoning on complex tasks. However, integrating tools often destabilizes training",
+      "relevance_terms": [
+        "agentic reinforcement learning",
+        "agentic rl",
+        "tool-use"
+      ],
+      "score": 29,
       "evidence_level": "unreviewed_metadata"
     },
     {
@@ -95,6 +108,19 @@
       "evidence_level": "unreviewed_metadata"
     },
     {
+      "id": "2607.07178",
+      "title": "Entropy Pacing Policy Optimization for Multi-Task Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2607.07178",
+      "abstract_excerpt": "arXiv:2607.07178v2 Announce Type: replace Abstract: Recent breakthroughs of Reinforcement Learning (RL) have highlighted its potential for complex agentic Large Language Model (LLM) tasks. However, existing efforts largely focus on single-task settings, wherea",
+      "relevance_terms": [
+        "agentic reinforcement learning",
+        "agentic rl",
+        "reinforcement learning"
+      ],
+      "score": 23,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
       "id": "2607.26656",
       "title": "VulAgentRL: Detecting Interprocedural Vulnerabilities via Agentic Reinforcement Learning over Code Property Graphs",
       "url": "https://arxiv.org/abs/2607.26656",
@@ -160,6 +186,19 @@
       "evidence_level": "unreviewed_metadata"
     },
     {
+      "id": "2611.06483",
+      "title": "What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents?",
+      "url": "https://arxiv.org/abs/2611.06483",
+      "abstract_excerpt": "arXiv:2611.06483v2 Announce Type: replace Abstract: While multi-turn agentic reinforcement learning (RL) excels on long-horizon tasks, its performance gains remain highly sensitive to interaction constraints. Evaluating across sampling breadth $K$ and interact",
+      "relevance_terms": [
+        "agentic reinforcement learning",
+        "agentic rl",
+        "reinforcement learning"
+      ],
+      "score": 23,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
       "id": "2611.41420",
       "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
       "url": "https://arxiv.org/abs/2611.41420",
@@ -170,45 +209,6 @@
         "reinforcement learning"
       ],
       "score": 23,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2612.21412",
-      "title": "ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts",
-      "url": "https://arxiv.org/abs/2612.21412",
-      "abstract_excerpt": "arXiv:2612.21412v1 Announce Type: new Abstract: Execution of stateful tools across multiple rollouts for the same task is a major serving cost in agentic reinforcement learning (RL). Existing caching methods either restrict reuse to stateless calls or require ",
-      "relevance_terms": [
-        "agentic reinforcement learning",
-        "agentic rl",
-        "reinforcement learning"
-      ],
-      "score": 23,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2612.22039",
-      "title": "When to Remember: Working-Set Scheduling for Agentic RL Rollouts",
-      "url": "https://arxiv.org/abs/2612.22039",
-      "abstract_excerpt": "arXiv:2612.22039v1 Announce Type: new Abstract: Agentic reinforcement learning (RL) requires efficient rollout generation across multi-turn model and tool interactions. Synchronous rollouts advance a fixed batch of trajectories whose mean context length genera",
-      "relevance_terms": [
-        "agentic reinforcement learning",
-        "agentic rl",
-        "reinforcement learning"
-      ],
-      "score": 23,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2607.21419",
-      "title": "PATS: Policy-Aware Training Scaffolding for Agentic Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2607.21419",
-      "abstract_excerpt": "arXiv:2607.21419v3 Announce Type: replace Abstract: In long-horizon LLM agent reinforcement learning, weak policies often repeat similar failures, producing uninformative rollout trajectories and limiting effective policy optimization. Existing skill-centric m",
-      "relevance_terms": [
-        "agentic reinforcement learning",
-        "scaffold",
-        "reinforcement learning"
-      ],
-      "score": 22,
       "evidence_level": "unreviewed_metadata"
     }
   ]
