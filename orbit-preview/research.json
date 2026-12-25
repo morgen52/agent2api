@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T14:15:24+00:00",
+  "checked_at": "2026-12-25T06:19:24+00:00",
   "origin": "arXiv official cs.AI/cs.LG RSS",
   "disclaimer": "自动关键词筛选，仅是论文线索；未精读、未核验方法和实验，不代表研究结论。",
   "papers": [
@@ -14,6 +14,19 @@
         "scaffold"
       ],
       "score": 37,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
+      "id": "2612.41368",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "url": "https://arxiv.org/abs/2612.41368",
+      "abstract_excerpt": "arXiv:2612.41368v1 Announce Type: new Abstract: Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineerin",
+      "relevance_terms": [
+        "harness",
+        "scaffold",
+        "self-improvement"
+      ],
+      "score": 32,
       "evidence_level": "unreviewed_metadata"
     },
     {
@@ -40,6 +53,19 @@
         "tool-use"
       ],
       "score": 29,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
+      "id": "2606.02132",
+      "title": "Learning When Not to Act: Mitigating Tool Abuse in Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2606.02132",
+      "abstract_excerpt": "arXiv:2606.02132v3 Announce Type: replace Abstract: Agentic reinforcement learning can induce tool abuse, where models overuse external tools even for queries solvable by internal reasoning. Existing approaches mitigate this issue with uniform tool-use penalti",
+      "relevance_terms": [
+        "agentic reinforcement learning",
+        "tool use",
+        "tool-use"
+      ],
+      "score": 25,
       "evidence_level": "unreviewed_metadata"
     },
     {
@@ -177,32 +203,6 @@
       "title": "Sandman: A Sandbox Service for Production Agentic Reinforcement Learning",
       "url": "https://arxiv.org/abs/2610.39711",
       "abstract_excerpt": "arXiv:2610.39711v2 Announce Type: replace-cross Abstract: Agentic reinforcement learning (RL) needs stateful environments for tool execution and evaluation. Training jobs request thousands of environments in bursts that can overwhelm shared cluster services, w",
-      "relevance_terms": [
-        "agentic reinforcement learning",
-        "agentic rl",
-        "reinforcement learning"
-      ],
-      "score": 23,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2611.06483",
-      "title": "What Does Multi-Turn Reinforcement Learning Really Improve in LLM Agents?",
-      "url": "https://arxiv.org/abs/2611.06483",
-      "abstract_excerpt": "arXiv:2611.06483v2 Announce Type: replace Abstract: While multi-turn agentic reinforcement learning (RL) excels on long-horizon tasks, its performance gains remain highly sensitive to interaction constraints. Evaluating across sampling breadth $K$ and interact",
-      "relevance_terms": [
-        "agentic reinforcement learning",
-        "agentic rl",
-        "reinforcement learning"
-      ],
-      "score": 23,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2611.41420",
-      "title": "SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation",
-      "url": "https://arxiv.org/abs/2611.41420",
-      "abstract_excerpt": "arXiv:2611.41420v1 Announce Type: cross Abstract: Integrating context compaction techniques into agentic reinforcement learning (RL) allows large-language-model (LLM)-based agents to overcome the limit of the context window and to explore and learn more thorou",
       "relevance_terms": [
         "agentic reinforcement learning",
         "agentic rl",
