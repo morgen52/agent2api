@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T06:19:24+00:00",
+  "checked_at": "2026-12-31T06:40:11+00:00",
   "origin": "arXiv official cs.AI/cs.LG RSS",
   "disclaimer": "自动关键词筛选，仅是论文线索；未精读、未核验方法和实验，不代表研究结论。",
   "papers": [
@@ -53,6 +53,19 @@
         "tool-use"
       ],
       "score": 29,
+      "evidence_level": "unreviewed_metadata"
+    },
+    {
+      "id": "2612.48111",
+      "title": "Coverage Is Not Credit: Auditing Tool-Use Decisions and Text Planning in Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.48111",
+      "abstract_excerpt": "arXiv:2612.48111v1 Announce Type: new Abstract: In agentic RL, sampling a tool action does not guarantee it gets appreciable weight in the objective. We audit this gap at three granularities -- the tool-use decision, the plan conditioned on the tool observatio",
+      "relevance_terms": [
+        "agentic reinforcement learning",
+        "agentic rl",
+        "tool-use"
+      ],
+      "score": 28,
       "evidence_level": "unreviewed_metadata"
     },
     {
@@ -190,19 +203,6 @@
       "title": "NeMo-DCR: Bit-Exact Delta-Compressed Refit for Scalable Agentic RL at Trillion-Parameter Scale",
       "url": "https://arxiv.org/abs/2610.08430",
       "abstract_excerpt": "arXiv:2610.08430v2 Announce Type: replace-cross Abstract: Agentic reinforcement learning (RL) disaggregates training from rollout into different clusters, so each policy update must reach rollout clusters before the next batch: a full 1T checkpoint takes 87.5 ",
-      "relevance_terms": [
-        "agentic reinforcement learning",
-        "agentic rl",
-        "reinforcement learning"
-      ],
-      "score": 23,
-      "evidence_level": "unreviewed_metadata"
-    },
-    {
-      "id": "2610.39711",
-      "title": "Sandman: A Sandbox Service for Production Agentic Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2610.39711",
-      "abstract_excerpt": "arXiv:2610.39711v2 Announce Type: replace-cross Abstract: Agentic reinforcement learning (RL) needs stateful environments for tool execution and evaluation. Training jobs request thousands of environments in bursts that can overwhelm shared cluster services, w",
       "relevance_terms": [
         "agentic reinforcement learning",
         "agentic rl",
